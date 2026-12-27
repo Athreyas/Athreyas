@@ -1,10 +1,5 @@
-- 👋 Hi, I’m @Athreyas
-- 👀 I’m interested in CyberSecurity, Data Engineering, and AI
-- 🌱 I’m currently learning Full Stack Web Development and AI programming
-- 💞️ I’m looking to collaborate on leaning and exploring new projects 
-- 📫 How to reach me by messaging me here in messages. 
+Hi, I'm Athreyas, a Senior Staff Site Reliability Engineer at Zscaler.
 
-<!---
-Athreyas/Athreyas is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I build the systems that turn bare-metal servers into working production clusters. I've spent ten years on global infrastructure, at Zscaler on company-owned hardware and at Akamai on AWS. What interests me most is the infrastructure under AI: GPU fleets, bare metal, and getting new clusters live quickly and safely.
+
+My projects and home lab notes are on [monk97.me](https://monk97.me).
